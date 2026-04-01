@@ -1,0 +1,11 @@
+reorientation
+re-orientation
+reorientated
+reoriented
+(?i)mental status improved.{0,30}?(baseline|hypercarbia)
+
+(?i)(bp|blood pressure) recovered rapidly.{0,20}?mental status
+
+(?i)mental status improved.{0,30}?(cpap|oxygenation)
+
+(?i)precautions and observations were discontinued.{0,40}?patient was settled.{0,20}?follow(ed)? staff direction

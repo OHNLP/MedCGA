@@ -1,0 +1,10 @@
+family helps with (\S+\s+){0,8}(finances|pay the money)
+helps with (\S+\s+){0,8}pay the money
+upset at the bank
+not have (\S+\s+){0,8}checking account
+makes errors (\S+\s+){0,8}reading numbers
+(?i)lack of medical diagnosis.{0,40}?incompetence.{0,20}?(manage (his|her|their) finances|financial decision)
+
+(?i)a trusted individual should monitor (his|her|their) finances.{0,40}?(bills|unwise|unusual|expenditures|paid on time)
+
+(?i)before (he|she|they) let me handle (it|the money).{0,20}?money would be gone in days

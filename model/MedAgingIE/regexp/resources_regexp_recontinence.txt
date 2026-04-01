@@ -1,0 +1,19 @@
+continence
+incontinence issue.+
+bladder:  continent
+continent 
+//UT
+urinary stress incontinence
+bowel or bladder incontinence
+episode of enuresis
+incontinence
+incotinence
+continent of urineno
+urinary incontinence
+urinary urgency
+urge incontinence
+urinary leakage
+(?i)\bincontinent\b.{0,15}?(urine|urinary|stool|bowel|bladder)
+(?i)(no|did not have|absent|lack of).{0,15}?(bm|bms|bowel movements?|stool|defecation)
+(?i)(urinary|bladder).{0,20}?(urgency|leakage|leaking|accident|dribbling)
+(?i)\bno\b.{0,10}?(bowel|stool).{0,10}?incontinence

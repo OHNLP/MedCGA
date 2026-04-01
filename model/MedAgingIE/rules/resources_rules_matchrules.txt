@@ -1,0 +1,136 @@
+//PRIORITY
+RULENAME="cm_regoc",REGEXP="\b(?:%regoc)\b",LOCATION="",NORM="goal_of_care"
+RULENAME="cm_relimitationLifeSustaining",REGEXP="\b(?:%relimitationLifeSustaining)\b",LOCATION="",NORM="limitation_of_lst"
+RULENAME="cm_rehospice",REGEXP="\b(?:%rehospice)\b",LOCATION="",NORM="hospice"
+RULENAME="cm_repalliative",REGEXP="\b(?:%repalliative)\b",LOCATION="",NORM="palliative_care"
+
+
+//LIFE AND SOCIAL NEEDS
+RULENAME="cm_r_financialstrain",REGEXP="(?i)\b%refinancialstrain\b",LOCATION="",NORM="financial_strain"  
+RULENAME="cm_r_foodinsecurity",REGEXP="(?i)\b%refoodinsecurity\b",LOCATION="",NORM="food_insecurity"
+RULENAME="cm_r_housinginstability",REGEXP="(?i)\b%rehousinginstability\b",LOCATION="",NORM="housing_insecurity"
+RULENAME="cm_r_socialfamilysupport",REGEXP="(?i)\b%resocialfamilysupport\b",LOCATION="",NORM="social_family_support"  
+RULENAME="cm_r_transportationbarrier",REGEXP="(?i)\b%retransportationbarrier\b",LOCATION="",NORM="transportation_barrier"
+
+//MEDICATION
+
+
+//DELIRIUM
+RULENAME="cm_r_deli",REGEXP="\b%redelirium\b",LOCATION="",NORM="delirium"
+RULENAME="cm_r_cam",REGEXP="\b%recam\b",LOCATION="",NORM="cam_screening_positive"
+RULENAME="cm_r_agit",REGEXP="\b%reagit\b",LOCATION="",NORM="agitation"
+RULENAME="cm_r_ams",REGEXP="\b%reams\b",LOCATION="",NORM="ams"
+RULENAME="cm_r_confu",REGEXP="\b%reconfusion\b",LOCATION="",NORM="confusion"
+RULENAME="cm_r_drow",REGEXP="\b(?:%redrowsy)\b",LOCATION="",NORM="drowsy"
+RULENAME="cm_r_reorien",REGEXP="\b(?:%rereorient)\b",LOCATION="",NORM="reoriented"
+RULENAME="cm_r_dis",REGEXP="\b%redisconnected\b",LOCATION="",NORM="disconnected"
+RULENAME="cm_r_inatte",REGEXP="\b%reinattention\b",LOCATION="",NORM="inattention"
+RULENAME="cm_r_fluct",REGEXP="\b%refluctu\b",LOCATION="",NORM="fluctuation"
+RULENAME="cm_r_ence",REGEXP="\b%reencephalopathy\b",LOCATION="",NORM="encephalopathy"
+RULENAME="cm_r_disori",REGEXP="\b%redisorient\b",LOCATION="",NORM="disoriented"
+RULENAME="cm_r_distk",REGEXP="\b%redisorganizedthinking\b",LOCATION="",NORM="disorganized_thinking"
+RULENAME="cm_r_hall",REGEXP="\b%rehall\b",LOCATION="",NORM="hallucination"
+
+//Cognitive
+RULENAME="cm_r_adrd",REGEXP="\b%readrd\b",LOCATION="",NORM="cognitive_impairment"
+
+//Depression
+RULENAME="cm_r_depression",REGEXP="\b%redepression\b",LOCATION="",NORM="depression"
+
+//FUNCTION
+RULENAME="cm_rephysicalactivity",REGEXP="\b(?:%rephysicalactivity)\b",LOCATION="",NORM="physical_activity"
+
+RULENAME="fall_excl",REGEXP="\b(?i)(%refallRemove)\b",LOCATION="NA",NORM="REMOVE"
+RULENAME="cm_refall",REGEXP="\b(?:%refall)\b",LOCATION="",NORM="falls"
+
+
+RULENAME="cm_readl",REGEXP="\b(?:%reimpairment) (\S+\s+){0,20}(?:%readl)\b",LOCATION="",NORM="basic_adl"
+RULENAME="cm_readl",REGEXP="\b(?:%reassistant) (\S+\s+){0,20}(?:%readl)\b",LOCATION="",NORM="basic_adl"
+RULENAME="cm_readl",REGEXP="\b(adl.+s.+ (\S+\s+){0,20}(?:%reassistant))\b",LOCATION="",NORM="basic_adl"
+RULENAME="cm_readl",REGEXP="\b(adl.+s.+ (\S+\s+){0,20}(?:%reimpairment))\b",LOCATION="",NORM="basic_adl"
+RULENAME="cm_readl",REGEXP="\b(alteration in self-care ability)\b",LOCATION="",NORM="basic_adl"
+RULENAME="cm_readl",REGEXP="\b(return (\S+\s+){0,5}to functional activities of daily living)\b",LOCATION="",NORM="basic_adl"
+RULENAME="cm_readl",REGEXP="\b(train (\S+\s+){0,5}in techniques (?:%readl))\b",LOCATION="",NORM="basic_adl"
+RULENAME="cm_readl",REGEXP="\b(function adl.+idal problem list)\b",LOCATION="",NORM="basic_adl"
+RULENAME="cm_readlSpecific",REGEXP="\b(?:%readlSpecific)\b",LOCATION="",NORM="basic_adl"
+
+RULENAME="cm_rebathing",REGEXP="\b(?:%rebathingSpecific)\b",LOCATION="",NORM="bathing"
+RULENAME="cm_rebathing",REGEXP="\b(?:%reimpairment) (\S+\s+){0,20}(?:%rebathing)\b",LOCATION="",NORM="bathing"
+RULENAME="cm_rebathing",REGEXP="\b(?:%reassistant) (\S+\s+){0,20}(?:%rebathing)\b",LOCATION="",NORM="bathing"
+
+RULENAME="cm_redressing",REGEXP="\b(?:%reimpairment) (\S+\s+){0,20}(?:%redressing)\b",LOCATION="",NORM="dressing"
+RULENAME="cm_redressing",REGEXP="\b(?:%reassistant) (\S+\s+){0,20}(?:%redressing)\b",LOCATION="",NORM="dressing"
+RULENAME="cm_redressing",REGEXP="\b(?:%redressingSpecific)\b",LOCATION="",NORM="dressing"
+
+RULENAME="cm_retransferring",REGEXP="\b(?:%reimpairment) (\S+\s+){0,20}(?:%retransferring)\b",LOCATION="",NORM="transferring"
+RULENAME="cm_retransferring",REGEXP="\b(?:%reassistant) (\S+\s+){0,20}(?:%retransferring)\b",LOCATION="",NORM="transferring"
+RULENAME="cm_retransferring",REGEXP="\b(?:%retransferring) (\S+\s+){0,5}(?:%reimpairment)\b",LOCATION="",NORM="transferring"
+RULENAME="cm_retransferring",REGEXP="\b(?:%retransferring) (\S+\s+){0,5}(?:%reassistant)\b",LOCATION="",NORM="transferring"
+RULENAME="cm_retransferring",REGEXP="\b(?:%retransferringSpecific)\b",LOCATION="",NORM="transferring"
+
+RULENAME="cm_recontinence",REGEXP="\b(?:%recontinence)\b",LOCATION="",NORM="continence"
+RULENAME="cm_recontinence",REGEXP="\bgenitourinary.+  (\S+\s+){0,20},.+incontinence\b",LOCATION="",NORM="continence"
+
+RULENAME="cm_retoileting",REGEXP="\b(?:%reimpairment) (\S+\s+){0,8}(?:%retoileting)\b",LOCATION="",NORM="toileting"
+RULENAME="cm_retoileting",REGEXP="\b(?:%reassistant) (\S+\s+){0,8}(?:%retoileting)\b",LOCATION="",NORM="toileting"
+RULENAME="cm_retoileting",REGEXP="\b(?:%retoiletingSpecific)\b",LOCATION="",NORM="toileting"
+
+RULENAME="cm_refeeding",REGEXP="\b(?:%reimpairment) (\S+\s+){0,20}(?:%refeeding)\b",LOCATION="",NORM="feeding"
+RULENAME="cm_refeeding",REGEXP="\b(?:%reassistant) (\S+\s+){0,20}(?:%refeeding)\b",LOCATION="",NORM="feeding"
+RULENAME="cm_refeeding",REGEXP="\b(?:%refeedingSpecific)\b",LOCATION="",NORM="feeding"
+
+RULENAME="cm_reiadl",REGEXP="\b(?:%reimpairment) (\S+\s+){0,8}(?:%reiadl)\b",LOCATION="",NORM="instrumental_adl"
+RULENAME="cm_reiadl",REGEXP="\b(?:%reassistant) (\S+\s+){0,8}(?:%reiadl)\b",LOCATION="",NORM="instrumental_adl"
+RULENAME="cm_reiadl",REGEXP="\b(?:%reiadlSpecific)\b",LOCATION="",NORM="instrumental_adl"
+
+RULENAME="cm_retelephone",REGEXP="\b(?:%reimpairment) (\S+\s+){0,8}(?:%retelephone)\b",LOCATION="",NORM="telephone_use"
+RULENAME="cm_retelephone",REGEXP="\b(?:%reassistant) (\S+\s+){0,8}(?:%retelephone)\b",LOCATION="",NORM="telephone_use"
+
+RULENAME="cm_reshopping",REGEXP="\b(?:%reimpairment) (\S+\s+){0,8}(?:%reshopping)\b",LOCATION="",NORM="shopping"
+RULENAME="cm_reshopping",REGEXP="\b(?:%reassistant) (\S+\s+){0,8}(?:%reshopping)\b",LOCATION="",NORM="shopping"
+RULENAME="cm_reshopping",REGEXP="\b(?:%refamily) (\S+\s+){0,8}(?:%reshopping)\b",LOCATION="",NORM="shopping"
+RULENAME="cm_reshopping",REGEXP="\b(?:%reshoppingSpecific)\b",LOCATION="",NORM="shopping"
+
+RULENAME="cm_refoodpreparing",REGEXP="\b(?:%reimpairment) (\S+\s+){0,12}(?:%refoodpreparing)\b",LOCATION="",NORM="preparing_food"
+RULENAME="cm_refoodpreparing",REGEXP="\b(?:%reassistant) (\S+\s+){0,12}(?:%refoodpreparing)\b",LOCATION="",NORM="preparing_food"
+RULENAME="cm_refoodpreparing",REGEXP="\b(?:%refoodpreparing) (\S+\s+){0,12}(?:%reimpairment)\b",LOCATION="",NORM="preparing_food"
+RULENAME="cm_refoodpreparing",REGEXP="\b(?:%refoodpreparing) (\S+\s+){0,12}(?:%reassistant)\b",LOCATION="",NORM="preparing_food"
+RULENAME="cm_refoodpreparing",REGEXP="\b(?:%refoodpreparingSpecific)\b",LOCATION="",NORM="foodpreparing"
+
+RULENAME="cm_retransportation",REGEXP="\b(?:%reimpairment) (\S+\s+){0,8}(?:%retransportation)\b",LOCATION="",NORM="using_transportation"
+RULENAME="cm_retransportation",REGEXP="\b(?:%reassistant) (\S+\s+){0,8}(?:%retransportation)\b",LOCATION="",NORM="using_transportation"
+RULENAME="cm_retransportation",REGEXP="\b(?:%renegation) (\S+\s+){0,8}(?:%retransportation)\b",LOCATION="",NORM="using_transportation"
+RULENAME="cm_retransportation",REGEXP="\b(?:%refamily) (\S+\s+){0,8}(?:%retransportation)\b",LOCATION="",NORM="using_transportation"
+RULENAME="cm_retransportation",REGEXP="\b(?:%retransportation) (\S+\s+){0,8}(?:%refamily)\b",LOCATION="",NORM="using_transportation"
+RULENAME="cm_retransportation",REGEXP="\b(?:%retransportationSpecific)\b",LOCATION="",NORM="using_transportation"
+
+RULENAME="cm_rehousekeeping",REGEXP="\b(?:%reimpairment) (\S+\s+){0,15}(?:%rehousekeeping)\b",LOCATION="",NORM="housekeeping"
+RULENAME="cm_rehousekeeping",REGEXP="\b(?:%reassistant) (\S+\s+){0,15}(?:%rehousekeeping)\b",LOCATION="",NORM="housekeeping"
+RULENAME="cm_rehousekeeping",REGEXP="\b(?:%rehousekeeping) (\S+\s+){0,15}(?:%reimpairment)\b",LOCATION="",NORM="housekeeping"
+RULENAME="cm_rehousekeeping",REGEXP="\b(?:%rehousekeeping) (\S+\s+){0,15}(?:%reassistant)\b",LOCATION="",NORM="housekeeping"
+RULENAME="cm_rehousekeeping",REGEXP="\b(?:%rehousekeepingSpecific)\b",LOCATION="",NORM="housekeeping"
+
+RULENAME="cm_relaundry",REGEXP="\b(?:%reimpairment) (\S+\s+){0,8}(?:%relaundry)\b",LOCATION="",NORM="doing_laundry"
+RULENAME="cm_relaundry",REGEXP="\b(?:%reassistant) (\S+\s+){0,8}(?:%relaundry)\b",LOCATION="",NORM="doing_laundry"
+RULENAME="cm_relaundry",REGEXP="\b(?:%relaundrySpecific)\b",LOCATION="",NORM="doing_laundry"
+
+RULENAME="cm_remedication",REGEXP="\b(?:%reimpairment) (\S+\s+){0,8}(?:%remanagingMedication)\b",LOCATION="",NORM="managing_medication"
+RULENAME="cm_remedication",REGEXP="\b(?:%reassistant) (\S+\s+){0,8}(?:%remanagingMedication)\b",LOCATION="",NORM="managing_medication"
+RULENAME="cm_remedication",REGEXP="\b(?:%negation) (\S+\s+){0,8}(?:%remanagingMedication)\b",LOCATION="",NORM="managing_medication"
+RULENAME="cm_remedication",REGEXP="\b(?:%remedicationSpecific)\b",LOCATION="",NORM="managing_medication"
+RULENAME="medication_excl",REGEXP="\b(?i)discussed (\S+\s+){0,15}(?:% remanagingMedication)\b",LOCATION="NA",NORM="REMOVE"
+
+RULENAME="cm_rehandyman",REGEXP="\b(?:%reimpairment) (\S+\s+){0,8}(?:%rehandyman)\b",LOCATION="",NORM="handyman_work"
+RULENAME="cm_rehandyman",REGEXP="\b(?:%reassistant) (\S+\s+){0,8}(?:%rehandyman)\b",LOCATION="",NORM="handyman_work"
+RULENAME="cm_rehandyman",REGEXP="\b(avoid (\S+\s+){0,8}(?:%rehandyman))\b",LOCATION="",NORM="handyman_work"
+
+
+RULENAME="cm_refinance",REGEXP="\b(?:%reimpairment) (\S+\s+){0,12}(?:%refinance)\b",LOCATION="",NORM="handing_finance"
+RULENAME="cm_refinance",REGEXP="\b(?:%refinance) (\S+\s+){0,12}(?:%reimpairment)\b",LOCATION="",NORM="handing_finance"
+RULENAME="cm_refinance",REGEXP="\b(?:%refinance) (\S+\s+){0,12}(?:% reassistant)\b",LOCATION="",NORM="handing_finance"
+RULENAME="cm_refinance",REGEXP="\b(?:%reassistant) (\S+\s+){0,12}(?:%refinance)\b",LOCATION="",NORM="handing_finance"
+RULENAME="cm_refinance",REGEXP="\b(?:%refinanceSpecific)\b",LOCATION="",NORM="handing_finance"
+
+
+
+

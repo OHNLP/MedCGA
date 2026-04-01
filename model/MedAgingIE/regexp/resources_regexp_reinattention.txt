@@ -1,0 +1,15 @@
+inattentive
+inattention
+not paying attention
+inattentiveness
+difficulty following directions
+repeats questions
+ask questions repeatedly
+frequent distraction
+(?i)auditory attention span (was )?deficient
+
+(?i)unable to answer.{0,30}?(review of systems|questions)
+
+(?i)able to respond relevantly.{0,30}?(encouragement|prompting)
+
+(?i)latent respond(ing|s)?.{0,30}?long(er)? than expected (testing|session)

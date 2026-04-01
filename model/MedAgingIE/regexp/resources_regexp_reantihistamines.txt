@@ -1,0 +1,121 @@
+First.?generation antihistamines
+brompheniramine
+chlorpheniramine
+cyproheptadine
+dimenhydrinate
+diphenhydramine
+Doxylamine
+Hydroxyzine
+Meclizine
+Promethazine
+Triprolidine
+Nitrofurantoin
+Aspirin for primary prevention of cardiovascular disease
+warfarin for the treatment of nonvalvular atrial fibrillation or venous thromboembolism (VTE)
+Rivaroxaban for long-term treatment of nonvalvular atrial fibrillation or venous thromboembolism (VTE)
+Dipyridamole, oral short-acting (does not apply to extended-release combination with aspirin)
+Non-selective peripheral alpha-1 blockers for the treatment of hypertension
+Doxazosin
+Prazosin
+Terazosin
+Central alpha-agonists for the treatment of hypertension
+Clonidine
+Guanfacine
+Nifedipine, immediate release
+Amiodarone
+Dronedarone
+Digoxin for first-line treatment of atrial fibrillation or heart failure
+Antidepressants with strong anticholinergic activity, alone or in combination
+Amitriptyline
+Amoxapine
+Clomipramine
+Desipramine
+Doxepin >6 mg/day
+Imipramine
+Nortriptyline
+Paroxetine
+Antiparkinsonian agents with strong anticholinergic activity
+Benztropine (oral)
+Trihexyphenidyl
+Antipsychotics, first- (typical) and second- (atypical) generation
+Aripiprazole
+Haloperidol
+Olanzapine
+Quetiapine
+Risperidone
+Barbiturates
+Butalbital
+Phenobarbital
+Primidone
+Benzodiazepines
+Alprazolam
+Chlordiazepoxide
+Clobazam
+Clonazepam
+Clorazepate
+Diazepam
+Estazolam
+Lorazepam
+Midazolam
+Oxazepam
+Temazepam
+Triazolam
+Nonbenzodiazepine benzodiazepine receptor agonist hypnotics (“Z-drugs”)
+Eszopiclone
+Zaleplon
+Zolpidem
+Meprobamate
+Ergoloid mesylates (dehydrogenated ergot alkaloids)
+Androgens
+Methyltestosterone
+Testosterone
+Estrogens with or without progestins
+Insulin
+Sulfonylureas
+Gliclazide
+Glimepiride
+Glipizide
+Glyburide
+Desiccated thyroid
+Megestrol
+Growth hormone
+Proton-pump inhibitors
+Dexlansoprazole
+Esomeprazole
+Lansoprazole
+Omeprazole
+Pantoprazole
+Rabeprazole
+Metoclopramide
+GI antispasmodics with strong anticholinergic activity
+Atropine
+Clidinium-chlordiazepoxide
+Dicyclomine
+Hyoscyamine
+Scopolamine
+Mineral oil, given orally
+Desmopressin
+Aspirin >325 mg/day
+Diclofenac
+Diflunisal
+Etodolac
+Flurbiprofen
+Ibuprofen
+Indomethacin
+Ketorolac
+Meloxicam
+Nabumetone
+Naproxen
+Oxaprozin
+Piroxicam
+Sulindac
+Indomethacin
+Ketorolac
+Meperidine
+Skeletal muscle relaxants
+Carisoprodol
+Chlorzoxazone
+Cyclobenzaprine
+Metaxalone
+Methocarbamol
+Orphenadrine

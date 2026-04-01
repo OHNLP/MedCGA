@@ -1,0 +1,5 @@
+activity status.+ bedbound
+(?i)\bactivity status\b.{0,10}?(bedbound|out of bed|ambulatory|wheelchair)
+(?i)\bactivity assistance\b.{0,10}?(one|two|[0-9]+)[ -]?(person|staff)? assistance
+(?i)\b(dependent|rely|reliant|needs help)\b.{0,30}?\b(iadl|adls?|caregiver|wife|family|spouse)
+(?i)(\bactivity status\b.{0,10}?(bedbound|out of bed|ambulatory|wheelchair)|\bactivity assistance\b.{0,10}?(one|two|[0-9]+)[ -]?(person|staff)? assistance|\b(dependent|rely|reliant|needs help)\b.{0,30}?\b(iadl|adls?|caregiver|wife|family|spouse))

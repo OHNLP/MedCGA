@@ -1,0 +1,9 @@
+confusion
+confused
+confusional
+confusing
+(?i)(c/o|complain(s|ed)? of).{0,20}?(vision|image|visual|blurred|hallucination|see(ing)? things)
+(?i)(duration|onset).{0,20}?(unclear|unknown)|unable to provide history
+(?i)(mindful|aware|oriented|orientation).{0,30}?(where she is|how (she|he) moves|place|space|location)
+(?i)(preoccupied|distracted|confused|denies).{0,30}?(intake|admission|information|conversation|instructions)
+(?i)(answers|responds).{0,20}?(some|few|inconsistently|not all).{0,20}?(questions|q['’]?s|correctly|wrong)

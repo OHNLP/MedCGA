@@ -1,0 +1,7 @@
+depressed
+depression
+depressive episode
+deprressive
+(?i)suicide(?:\s+\S+){0,5}attempt
+(?i)depressive(?:\s+\S+){0,3}disorder
+(?i)major(?:\s+\S+){0,5}depressive(?:\s+\S+){0,5}disorder

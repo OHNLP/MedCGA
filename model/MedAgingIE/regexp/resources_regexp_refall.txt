@@ -1,0 +1,17 @@
+a fall
+recurrent fall
+time of fall
+falls?
+fell
+fallen
+collapsed
+slipped
+tripped
+syncope
+falling
+syncopal (events?|episodes?|spells?)
+found (\S+\s+){0,3}on the ground
+on (\S+\s+){0,3}way down
+(?i)\bfall reported\b.*?(score\s*\d+)?
+(?i)\b(found|foud)\b.{1,20}?\bon the floor\b
+(?i)unclear.{1,40}?(on the floor|how long.*floor)

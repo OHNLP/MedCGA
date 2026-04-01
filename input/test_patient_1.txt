@@ -1,0 +1,98 @@
+Comprehensive Geriatric Assessment Note (Synthetic Example)
+
+Patient Name: Mary Thompson
+DOB: 03/14/1942 (Age: 83)
+Sex: Female
+Date of Visit: 04/01/2026
+Living Situation: Lives alone in a single-story home; daughter visits weekly
+
+Chief Complaint
+
+“I feel weaker lately and have had trouble remembering things.”
+
+History of Present Illness
+
+83-year-old female with history of hypertension, type 2 diabetes, osteoarthritis, and mild cognitive impairment presenting for routine geriatric assessment. Over the past 6 months, she reports progressive fatigue, decreased walking endurance, and occasional forgetfulness (misplacing items, missing appointments). No acute confusion. Reports 1 fall 2 months ago without injury.
+
+Past Medical History
+Hypertension
+Type 2 Diabetes Mellitus
+Osteoarthritis (knees, hands)
+Mild Cognitive Impairment
+Hyperlipidemia
+Medications
+Lisinopril 20 mg daily
+Metformin 500 mg BID
+Atorvastatin 20 mg nightly
+Acetaminophen PRN for pain
+Calcium + Vitamin D supplement
+Allergies
+NKDA
+Functional Status
+
+Activities of Daily Living (ADLs):
+
+Bathing: Independent
+Dressing: Independent
+Toileting: Independent
+Transferring: Independent
+Feeding: Independent
+
+Instrumental Activities of Daily Living (IADLs):
+
+Cooking: Needs assistance occasionally
+Shopping: Daughter assists
+Medication management: Uses pillbox, occasionally forgets doses
+Finances: Managed by daughter
+Transportation: No longer drives
+Cognitive Assessment
+Reports short-term memory decline
+Mini-Cog: 2/5 (abnormal)
+No evidence of delirium
+Insight: Partial
+Mood / Psychological
+Reports feeling “a bit down” due to reduced independence
+PHQ-9: 6 (mild depressive symptoms)
+No suicidal ideation
+Mobility / Fall Risk
+Gait: Slow, slightly unsteady
+Uses cane occasionally
+Timed Up and Go (TUG): 16 seconds (increased fall risk)
+Fall history: 1 fall in last 6 months
+Nutrition
+Appetite decreased
+Weight loss: ~5 lbs over 3 months
+BMI: 21.0
+Reports difficulty preparing meals
+Sensory Assessment
+Vision: Wears glasses, last exam >2 years ago
+Hearing: Mild hearing impairment, no hearing aids
+Social History
+Widow
+Retired school teacher
+No tobacco, no alcohol use
+Social isolation increasing
+Advance Care Planning
+Has advance directive
+Daughter is healthcare proxy
+Physical Exam (Abbreviated)
+Vitals: BP 138/72, HR 78, BMI 21.0
+General: Frail-appearing, no acute distress
+Neuro: Alert, oriented x2 (missed date)
+MSK: Reduced strength in lower extremities
+Gait: Slow, cautious
+Assessment
+Mild cognitive impairment, possible progression
+Frailty syndrome
+Increased fall risk
+Mild depressive symptoms
+Functional decline in IADLs
+Unintentional weight loss
+Plan
+Refer to neuropsychological evaluation
+Physical therapy for strength and balance
+Home safety evaluation
+Nutrition consult; consider Meals on Wheels
+Medication review for adherence strategies
+Encourage social engagement (senior center)
+Follow-up in 3 months

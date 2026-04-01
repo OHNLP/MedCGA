@@ -1,0 +1,33 @@
+// 1. Mentions of gas, ride, or transportation-related needs or issues
+(gas|ride)(\s+\S+){0,5} (voucher|concern|barrier|issue|need|problem|assist(ance)?|service|help(ing)?|use|resource|appointment|support|aid)
+
+// 2. Mentions of vouchers or assistance related to vehicles or transportation
+(voucher|concern|barrier|issue|need|problem|assist(ance)?|service|help(ing)?|use|resource|appointment|support|aid)\s(\s+\S+){0,10} (vehicle|car|rides?|transportation|drive|driving|gas)
+
+// 3. Mentions of traveling by foot
+(arrived?|travel(ing)?)\s(to|from|via)(\s+\S+){0,5}\s(by\s)?foot
+
+// 5. Concerns about getting home
+//concerns?(\s+\S+){0,2} show(\s+\S+){0,2} sget home
+
+// 6. Difficulty with parking and walking
+difficult(\s+\S+){0,2} spark(\s+\S+){0,10} scan walk
+
+// 7. Generalized expressions for requesting transportation help
+(would like|wants?|seeks?|requests?|needs?|requires?)\s+(transportation|ride|vehicle|car|driving|commute|travel)\s+(assistance|help|service|support|resource|aid|options?)
+
+// 8. Added explicit phrase match for "issues with transportation"
+(report(ed|s)?|experience(d|s)?|mention(ed|s)?|express(ed|es)?|state(d|s)?)\s(issues?|problems?|concerns?)\s(with|about)?\s(transportation|ride|vehicle|car|commute|travel)
+
+// 9. MetroLift and Medicaid Transportation (Case-Insensitive)
+(metro\s?lift|metroLift|medicaid transportation)
+metrolift
+metro lift
+medicaid transportation
+need(s?)(\s+\S+){0,5} transportation
+hitchhiking
+(?i)left(?:\s+\S+){0,5}house(?:\s+\S+){0,5}ambulance
+
+(?i)last left the house.{0,30}?ambulance
+
+(?i)do not drive a car.{0,30}?(unless cleared|until cleared|until approved) by

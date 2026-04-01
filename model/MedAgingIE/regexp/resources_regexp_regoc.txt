@@ -1,0 +1,35 @@
+goc.?
+(goals? (of|for) (care|treatment)|treatment goals?).?
+goals?(\S+\s+){0,3}(of|for)(\S+\s+){0,3}(care|treatment)
+family (meeting|discussion|discussions).?
+patient (goals?|values?).?
+quality of life.?
+prognostic discussions?.?
+illness understanding.?
+serious illness (conversation|discussion).?
+acp.?
+advance care planning 
+(advance|advanced) care planning.?
+supportive care.?
+comfort (care|approach|directed care|measures).?
+(advance|advanced) care plan(/goals of care)?.?
+end of life care.?
+what matters most.?
+time spent in counseling and.+or coordination of care
+(?i)i am in agreement with (the )?course of care
+
+(?i)anticipated outcomes.{0,20}?patient acknowledges.*?(pain|treated appropriately)
+
+(?i)anticipated outcomes.{0,20}?patient verbalizes understanding of (pain scale|treatment|instructions)
+
+(?i)long discussion held with patient( and (daughter|family|caregiver))?
+
+(?i)goal is home.{0,40}?team rounds|dmes as needed
+
+(?i)i discussed (the )?(test findings|diagnosis|treatment plans?)
+
+(?i)approximately \d{1,3} minutes? (was|were)? spent on (counseling|coordination of care)
+
+(?i)treatment plan (was )?discussed with (the )?patient
+
+(?i)time spent in (counseling|coordination of care)

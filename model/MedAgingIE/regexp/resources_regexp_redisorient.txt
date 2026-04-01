@@ -1,0 +1,13 @@
+disorient
+disoriented
+disorientated
+not (\S+\s+){0,3}oriented
+disorientation
+impaired orientation
+not oriented
+(?i)forget(s|ting)? where (things|items|objects) (are|were|go)
+(?i)never oriented to (self|place|time)
+(?i)orientation to place.{0,20}?-3 recall
+(?i)oriented.{0,20}?(only to|to self|to month|old memories)
+(?i)mindful of where (she|he|they) is.{0,20}?how (she|he|they) move(s)?
+(?i)oriented to self only

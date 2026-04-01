@@ -1,0 +1,37 @@
+\b(sedentary lifestyle|physically inactive|lack of (exercise|physical activity)|insufficient (exercise|physical activity)|low physical activity|impaired physical activity|reduced mobility|decreased activity|inactivity|limited mobility|mobility impairment|inactivity due to illness|disuse)\b
+balance is off
+pain when walking
+(poor|problem withs) balance
+completed balance therapy
+pain with PT
+exercises for balance therapy
+
+(?i)activity assistance
+
+(?i)balance (continues to be|remains|is still) an issue
+
+(?i)can only take \d{1,3} steps?.{0,30}?severe dyspnea
+
+//(?i)doing much better.{0,30}?stable gait|improvement.{0,20}?boxing|ballet
+
+//(?i)encouraged (outside )?activities.{0,20}?exercise
+
+(?i)working with pt.{0,30}?(help(ed)?|improve(d)? mobility)
+
+balance is off
+
+(?i)numbness in (her|his) (left|right|l|r)? foot.{0,30}?soreness in (both )?heels.{0,30}?(pain when walking)
+
+gait is off|poor balance
+
+(?i)completed balance therapy.{0,40}?(help(ed)?|beneficial)
+
+(?i)problems with balance.{0,40}?(following|after) (a )?recent (illness|infection|pneumonia)
+
+//(?i)improved (her|his)? strength and pain.{0,30}?pt
+
+(?i)doing some of the exercises for balance therapy( but not all)?
+
+//(?i)show(ed)? (her|him)? how to practice (her|his)? gait.{0,50}?(walking|forward|backward|sideways)
+
+(?i)since (our )?last visit.{0,30}?(feeling better|improvement of (her|his)? movement symptoms)

@@ -1,0 +1,31 @@
+dnr
+dnrdni
+dni
+dnr.?dni
+do.?not.?resuscitate
+do.?not.?intubate
+no intubation
+no mechanical ventilation
+no ventilation
+no cpr
+declines cpr
+no cardiopulmonary resuscitation
+chest compressions
+no defibrillation
+no dialysis
+no nippv
+no bipap
+no endotracheal intubation
+no mechanical intubation
+declines dialysis
+refuses dialysis
+cmo
+comfort measures
+comfort care
+do.?not.?resuscitate.?do.?not.?intubate
+dnr.?dni.?dnh
+dnr.?i
+dnar
+dnr.?i
+//shocks
+//comfort

@@ -1,0 +1,15 @@
+(medication management|managing medication.?|medication administration|administer.? medications|take meds)
+(administration|administer.? medications|take meds)
+(?i)denied (the )?(want|need) for mental health treatment.{0,40}?off medications?
+
+(?i)does not know when (he|she|they) last took (his|her|their) medication
+
+(?i)refus(ed|ing) (insulin|medication(s)?|blood sugar measurements?)
+
+(?i)(bp|blood pressure) (is )?high.{0,20}?(stopped taking (her|his) meds?)
+
+(?i)forget(s|ting)? to take (the )?2nd dose.{0,40}?(remember to take it)?
+
+(?i)adhere to (antibiotic|medication) regimen
+
+(?i)does not remember why (she|he|they) stopped taking it

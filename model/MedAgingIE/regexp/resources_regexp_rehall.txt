@@ -1,0 +1,12 @@
+hallucination
+hallucinations
+was seeing things
+hallucinating
+seeing eyes
+hallucinatory
+hallucinated
+(?i)c/o.{0,20}?(jerky images|vision|visual disturbance)
+
+(?i)reported not doing well on.*?amantadine.{0,40}?(hallucinations|flu[- ]like symptoms|feeling poorly)
+
+(?i)patterns? in (the )?floor start to move

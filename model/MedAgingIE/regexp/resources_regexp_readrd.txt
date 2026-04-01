@@ -1,0 +1,40 @@
+\b(cognitive\s(?:impairment|deficits?|decline)|mild\s+cognitive\s+impairment|MCI|impaired\s+(?:memory|judgment|orientation)|difficulty\s+concentrating|memory\s+concerns?\b|(?:worry|worries|concerns?)\s+about\s+memory|memory\s+(?:impairment|deficits?|decline))\b
+alzheimer.?
+alzheimer
+mild cognitive impairment
+brain degeneration
+cerebral degeneration
+cognitive concerns
+cognitive decline
+cognitive deficit
+cognitive dysfunction
+cognitive impairment
+cognitive inefficiencies
+cognitive issues
+concerns? regarding cognitive function
+dementia
+gradually progressive dementia
+lewy body
+senility
+memory concern.?
+memory difficulties
+memory loss
+memory deficit
+poor memory
+impaired (memory|judgement|orientation)
+impairment in verbal learning and memory
+mild impairment in verbal learning and memory
+multifactorial mild cognitive dysfunction
+underlying cognitive impairment
+organic brain syndrome
+ftld
+frontotemporal lobar degeneration
+concentration poor
+dysamnesia
+(?i)\b(confirm(s|ed)?|diagnosed?|evidence of)\b.{1,30}?\b(mild )?(dementia|amnesia|cognitive (impairment|decline))
+(?i)\b(moca|recall|memory|clock (drawing|construction)|calculation|learning curve|word[- ]finding|months backwards)\b.{0,30}?(score|impaired|low|difficult|poor|problem|unable|declin(e|ing))
+(?i)\b(memory|forget(s|ting)?|recall|remember|confus(ed|ion))\b.{0,30}?(declin(e|ing)|worsening|difficulty|issue|trouble|concern|impaired|problem)
+(?i)\b(insight|judgment|awareness|functional status)\b.{0,20}?(impaired|limited|problem|poor|reduced)
+(?i)\b(remote memory\b.{0,10}?good|recent memory\b.{0,10}?(impaired|poor|difficulty))
+(?i)\b(spouse|family|informant|partner|wife|husband)\b.{0,30}?(noted|reported|concern(ed)?|worried|forgetful)
+(?i)\b(not formally assessed|denies (memory|cognitive)|negative neurological|no concern)

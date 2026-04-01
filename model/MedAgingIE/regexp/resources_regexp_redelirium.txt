@@ -1,0 +1,5 @@
+delirium
+delirious
+delerium
+(?i)became(?:\s+\S+){0,5}delirious
+[\\w\\s]+/delirium

@@ -1,0 +1,10 @@
+agitated
+agitation
+aggitation
+(?i)assault(ive)?(?:\s+\S+){0,5}(thoughts?|behavior|attempts?)
+(?i)agitated(?:\s+\S+){0,5}wean
+(?i)restless(?:\s+\S+){0,5}sit
+(?i)uncooperative(?:\s+\S+){0,5}isolative(?:\s+\S+){0,5}entitled
+(?i)behavioral(?:\s+\S+){0,3}outbursts
+(?i)sitter(?:\s+\S+){0,5}prevent
+(?i)limits(?:\s+\S+){0,3}(intrusive|interruptive)(?:\s+\S+){0,3}behavior
